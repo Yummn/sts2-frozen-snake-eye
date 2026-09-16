@@ -1,19 +1,32 @@
-﻿# 冻蛇之眼 / FrozenSnakeEye
+# 冻蛇之眼 / FrozenSnakeEye
 
-Slay the Spire 2 mod that grants Frozen Snake Eye at run start.
+> 项目分类：个人项目 / 《杀戮尖塔 2》Mod / 小功能 Mod / 归档可用
 
-这些是给《Slay the Spire 2 / 杀戮尖塔2》v103/v107 调试制作的 MOD 归档。可安装压缩包放在 GitHub Releases；如果有多个版本，Release 按旧版到新版保留。
+一个简单的《杀戮尖塔 2》Mod：在每局开始时给予 Frozen Snake Eye。
+
+这个仓库主要保存已发布版本与使用说明，安装包放在 GitHub Releases。
 
 ## 下载
 
-- [v0.1.0](https://github.com/Yummn/sts2-frozen-snake-eye/releases/tag/v0.1.0)
+推荐使用最新版本：
+
 - [v0.2.0](https://github.com/Yummn/sts2-frozen-snake-eye/releases/tag/v0.2.0)
+- [全部 Releases](https://github.com/Yummn/sts2-frozen-snake-eye/releases)
+
+当前发布包覆盖：
+
+- Android v0.103.x
+- Android v0.110.1
+- PC v0.107.x
+
+请按 Release 文件名选择与自己游戏版本一致的安装包。
 
 ## 安装
 
-下载对应 Release 里的 zip，解压后把其中的 $(@{Id=FrozenSnakeEye; Repo=sts2-frozen-snake-eye; Name=冻蛇之眼 / FrozenSnakeEye; Desc=Slay the Spire 2 mod that grants Frozen Snake Eye at run start.; Versions=System.Object[]}.Id) 文件夹放入游戏 mods 目录。
+1. 下载对应版本的 ZIP。
+2. 解压后，将其中的 `FrozenSnakeEye` 文件夹完整复制到游戏 `mods/` 目录。
+3. 在启动器中启用模组。
 
-## 备注
+## 维护状态
 
-- 最新本地整合包来自 C:\Users\yummn\Downloads\杀戮尖塔2MOD\可安装-已测试v103。
-- 旧版本仅作留档；通常建议使用最新版本。
+这是一个功能较单一的小型 Mod，旧版本主要用于兼容和留档；通常建议优先使用最新 Release。
